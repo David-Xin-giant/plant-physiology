@@ -1,11 +1,5 @@
-v1.2.0 下载导览页：上传与分享说明
-
-1. 把本文件夹整体（建议改名或保持为 download）拖到 GitHub Pages 仓库根目录。不要只上传 APK，也不要把 index.html 拖到仓库根目录覆盖 PWA。
-2. 打开仓库 Settings → Pages，等待部署完成。页面链接是：
-   https://<用户名>.github.io/<仓库名>/download/
-   或 https://<用户名>.github.io/<仓库名>/download/index.html
-   打开后应先看到带应用预览、安装步骤和下载按钮的中文导览页。
-3. 分享给同学的是上面的“页面链接”。只有点页面里的绿色下载按钮才会下载 APK。
-   不要分享 https://<用户名>.github.io/<仓库名>/download/PlantPhysiologyQuiz-1.2.0.apk 这个以 .apk 结尾的直链，因为浏览器对直链只会下载或调用安装，不会显示导览页。GitHub Release 附件链接同样只是直接下载。
-4. GitHub Release 可另外新建标签 android-v1.2.0，上传 APK 作为附件；旧版 v1.0.0、v1.1.0 不要删除或覆盖。
-5. 旧版 App 直接安装本 APK 即可覆盖升级；若出现错误请保存提示原文。
+v1.3.0 全新产品介绍下载页：
+1. 把整个 download 文件夹上传到 GitHub Pages 仓库根目录（覆盖同名 download 文件夹里的旧文件）。页面链接 /download/ 或 /download/index.html。
+2. 页面含全新首屏介绍、真实应用截图、下载按钮、功能详解、安装步骤与校验值；手机底部有固定下载按钮。
+3. 分享页面链接；不要分享以 .apk 结尾的直链。该目录中 index.html 所在的 download 路径与 PWA 的下载入口对应。
+4. 同时上传新版 dist 的 sw.js 与其余新文件，已有客户端先打开主 PWA 一次激活新 Worker。
