@@ -1,1 +1,78 @@
-1
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#185c3d">
+<title>植物生理学题库 · Android 原生版下载</title>
+<style>
+:root{--green:#185c3d;--deep:#103e30;--ink:#18332b;--soft:#52645b;--paper:#fffdf7;--bg:#f4f0e6;--gold:#c58d2f;--berry:#a4503f;--line:#ded8c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(900px 450px at 85% 0,#e3ebd9,transparent 65%),var(--bg);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{width:min(100% - 36px,1060px);margin:auto}header{display:flex;align-items:center;gap:12px;padding:24px 0}.brand{display:flex;align-items:center;gap:12px}.brand img{width:44px;height:44px;border-radius:12px}.brand b{display:block;font-family:"Songti SC","SimSun",serif;font-size:21px;letter-spacing:.04em}.brand span{display:block;font-size:9px;letter-spacing:.19em;color:var(--soft)}header .badge{margin-left:auto;border:1px solid rgba(24,92,67,.18);background:rgba(255,253,247,.6);border-radius:30px;padding:5px 12px;font-size:11px;color:var(--green);font-weight:650}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:center;padding:45px 0 58px}.kicker{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--green);border:1px solid rgba(24,92,67,.2);border-radius:30px;padding:5px 12px;background:rgba(255,253,247,.55)}.kicker i{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+h1{font-family:"Songti SC","SimSun",serif;font-size:clamp(33px,5vw,52px);line-height:1.3;letter-spacing:-.02em;margin:20px 0 15px}h1 em{color:var(--green);font-style:normal;position:relative}.lead{color:var(--soft);font-size:14.5px;line-height:1.95;max-width:560px;margin:0}
+.download{margin-top:27px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border-radius:14px;min-height:54px;padding:12px 25px;font-weight:700;font-size:16px;background:var(--green);color:#fffdf5;box-shadow:0 10px 24px rgba(24,92,67,.22);transition:transform .18s,background .18s}.btn:hover{transform:translateY(-2px);background:var(--deep)}.btn svg{width:20px;height:20px}.meta{font-size:11px;color:var(--soft);line-height:1.8}.meta b{color:var(--ink);font-weight:650}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag{font-size:11px;padding:4px 10px;border-radius:8px;background:#e3ede2;color:#2d5c48;font-weight:600}.tag.gold{background:#f6ecd1;color:#76571e}
+.phone-zone{position:relative;display:grid;place-items:center;min-height:420px}.halo{position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#bbd5bd,#4f8f73 60%,#2d6e57);box-shadow:0 32px 60px rgba(24,74,55,.22)}.halo:after{content:"";position:absolute;inset:-23px;border:1px dashed rgba(24,92,67,.25);border-radius:50%}.phone{position:relative;width:210px;background:#17352b;border-radius:31px;padding:12px 9px 14px;box-shadow:0 28px 55px rgba(12,49,36,.35),inset 0 0 0 1.5px rgba(255,255,255,.14);transform:rotate(-5deg)}.phone:before{content:"";position:absolute;top:11px;left:50%;transform:translateX(-50%);width:64px;height:16px;border-radius:20px;background:#17352b;z-index:2}.screen{height:390px;border-radius:21px;overflow:hidden;background:var(--bg);padding:30px 15px 15px}.s-brand{display:flex;align-items:center;gap:6px;font-family:"Songti SC","SimSun",serif;font-size:10px;font-weight:700}.s-brand img{width:19px;height:19px;border-radius:6px}.s-kicker{font-size:6px;color:var(--green);margin-top:16px}.screen h3{font-family:"Songti SC","SimSun",serif;font-size:18px;line-height:1.42;margin:5px 0 8px;font-weight:700}.s-line{height:4px;background:#d9d8c5;border-radius:4px;margin-top:4px}.s-line.short{width:67%}.s-card{margin-top:15px;background:var(--paper);border:1px solid rgba(24,51,43,.09);border-radius:12px;padding:12px 10px;box-shadow:0 6px 16px rgba(24,52,40,.05)}.s-row{display:flex;align-items:center;gap:6px;margin-bottom:8px}.s-ico{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#e2edd9;color:var(--green);font-size:11px;font-weight:700}.s-row b{display:block;font-size:8px;line-height:1.4}.s-row small{display:block;font-size:5.5px;color:#82938a;line-height:1.4}.s-btn{margin-top:11px;height:23px;border-radius:7px;background:var(--green);display:grid;place-items:center;color:#fffdf5;font-size:7px;font-weight:700}.leaf{position:absolute;width:55px;height:82px;background:linear-gradient(135deg,#5b9a7b,#1d6148);border-radius:100% 0 100% 0;transform:rotate(-24deg);left:8%;bottom:33px;box-shadow:0 14px 25px rgba(16,62,48,.24)}.leaf.gold{width:30px;height:46px;background:linear-gradient(135deg,#e0b65f,#b7832e);right:5%;left:auto;top:48px;transform:rotate(33deg)}
+section.panel{background:var(--paper);border:1px solid rgba(24,51,43,.1);border-radius:22px;padding:29px 32px;margin-bottom:20px;box-shadow:0 12px 36px rgba(34,53,42,.045)}.eyebrow{font-size:10px;letter-spacing:.17em;color:var(--soft);font-weight:700}h2{font-family:"Songti SC","SimSun",serif;font-size:26px;line-height:1.4;margin:4px 0 18px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{position:relative;padding-top:4px}.num{font-family:Georgia,serif;font-size:12px;font-weight:700;color:var(--green);border:1px solid #c6d9ca;background:#eff5ea;border-radius:9px;width:33px;height:33px;display:grid;place-items:center;margin-bottom:9px}.step h3{font-size:14px;margin:0 0 5px}.step p{margin:0;color:var(--soft);font-size:12px;line-height:1.9}.note{border-radius:12px;padding:12px 15px;margin-top:20px;background:#fbf0d7;border:1px solid #ecd9ad;color:#71582b;font-size:11.5px;line-height:1.85}.note b{color:#694913}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.feature{padding:15px 14px;border:1px solid rgba(24,51,43,.09);border-radius:12px;background:#fbf9f0}.feature strong{display:block;font-size:12.5px;margin-bottom:3px}.feature span{display:block;font-size:10.5px;color:var(--soft);line-height:1.8}.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}.compare > div{border-radius:12px;padding:15px 17px;background:#f1f6ee;border:1px solid #d5e3d1}.compare > div.old{background:#f6f2e8;border-color:#e8dfca}.compare b{display:block;font-size:13px;margin-bottom:4px;color:var(--green)}.compare .old b{color:#7b6842}.compare p{font-size:11.5px;color:var(--soft);margin:0;line-height:1.9}
+details{border-top:1px solid rgba(24,51,43,.1);padding:13px 1px}details:first-of-type{border-top:0;padding-top:0}summary{font-size:12.5px;font-weight:650;cursor:pointer;color:#2e5947}details p{font-size:11.5px;color:var(--soft);line-height:1.9;margin:5px 0 0 17px}.hash{font-family:ui-monospace,Consolas,monospace;font-size:10.5px;background:#f2f1e6;border-radius:8px;padding:9px 11px;word-break:break-all;color:#42574b;margin-top:11px}.footer{text-align:center;color:#849084;font-size:10.5px;padding:8px 0 38px;line-height:1.9}.footer b{color:#586d60}.toast{display:none;font-size:11px;color:var(--berry)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:18px;padding:24px 0 35px}.phone-zone{min-height:390px;order:2;transform:scale(.9);margin:-18px 0}.lead{font-size:13.5px}.btn{width:100%}.meta{width:100%}.steps{grid-template-columns:1fr;gap:17px}.features{grid-template-columns:1fr 1fr}.compare{grid-template-columns:1fr}section.panel{padding:23px 18px;border-radius:18px}h2{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="brand"><img src="./icon-192.png" alt="植物生理学题库图标"><div><b>植物生理学题库</b><span>ANDROID · OFFLINE STUDY APP</span></div></div><span class="badge">v1.1.0 原生安装包</span></header>
+  <section class="hero">
+    <div>
+      <span class="kicker"><i></i> ANDROID 独立应用 · 不是 PWA · 不依赖浏览器</span>
+      <h1>真正的 Android App，<br><em>下载、安装、离线用。</em></h1>
+      <p class="lead">把 14 份植物生理学课件对应的 1150 道可追溯题目装进口袋。安装后从桌面图标直接启动，全屏、无地址栏、无广告；所有题库与数据都封装在安装包里，飞机上也能继续练习。</p>
+      <div class="download">
+        <a class="btn" href="./PlantPhysiologyQuiz-1.1.0.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>下载 Android APK · v1.1.0</a>
+        <span class="meta"><b>0.75 MB</b> · Android 7.0 及以上<br>安装一次，之后无需联网</span>
+      </div>
+      <div class="tags"><span class="tag">原生外壳 APK</span><span class="tag">新增 Word DOCX 题库导入</span><span class="tag">1150 题</span><span class="tag">四种模式</span><span class="tag">即刻 / 完成后反馈</span><span class="tag gold">记录仅存本机</span></div>
+    </div>
+    <div class="phone-zone" aria-hidden="true"><div class="halo"></div><div class="leaf"></div><div class="leaf gold"></div><div class="phone"><div class="screen"><div class="s-brand"><img src="./icon-192.png" alt="">植物生理学</div><div class="s-kicker">今日练习 · 100 分标准卷</div><h3>把整本植物生理学，变成一场有迹可循的练习。</h3><div class="s-line"></div><div class="s-line short"></div><div class="s-card"><div class="s-row"><span class="s-ico">→</span><div><b>顺序作答</b><small>按课程脉络，从容推进</small></div></div><div class="s-row"><span class="s-ico">⤨</span><div><b>随机作答</b><small>打破顺序，检验真掌握</small></div></div><div class="s-btn">⚡ 即刻反馈　　◷ 完成后反馈</div></div></div></div></div>
+  </section>
+
+  <section class="panel">
+    <span class="eyebrow">INSTALL IN ONE MINUTE · 安装只需三步</span><h2>下载后，像普通 App 一样安装</h2>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h3>点按钮下载 APK</h3><p>建议在安卓手机的 Chrome、Edge 或系统浏览器中打开本页，点击上方按钮下载 <b>PlantPhysiologyQuiz-1.1.0.apk</b>。如果在微信里无法下载，请选择“在浏览器中打开”。</p></div>
+      <div class="step"><div class="num">02</div><h3>允许并确认安装</h3><p>下载完成后，在通知栏或“文件／下载”中点击 APK。首次安装时，按系统提示允许浏览器或文件管理器“安装未知应用”，再点“安装”。这是 Android 对非商店安装包的标准流程。</p></div>
+      <div class="step"><div class="num">03</div><h3>从桌面图标启动</h3><p>安装完成后，桌面出现“植物生理学题库”图标。点开即独立全屏 App，没有浏览器地址栏，不需要电脑，也不需要 GitHub Pages。首次打开后即可完全离线使用。</p></div>
+    </div>
+    <div class="note"><b>为什么系统可能提示“未知来源”或进行安全扫描？</b> 这是独立开发的本地学习工具，使用自签名证书签名，没有上架应用商店。请只从你信任的、自己上传的下载地址获取；下载后可用下面的 SHA-256 核对文件一致性。</div>
+  </section>
+
+  <section class="panel">
+    <span class="eyebrow">KEPT FROM THE ORIGINAL · 原有功能完整保留</span><h2>同一个题库，换成真正的安装应用</h2>
+    <div class="features">
+      <div class="feature"><strong>四种作答模式</strong><span>顺序、随机、重点题目、非重点题目，每种都含六个题型板块。</span></div>
+      <div class="feature"><strong>两种反馈方式</strong><span>即刻判分与解析，或交卷后统一反馈；每套标准卷 43 题、100 分。</span></div>
+      <div class="feature"><strong>个人错题与高频</strong><span>错题自动归档；累计答错 3 次的未掌握题进入高频汇总，可组专项卷。</span></div>
+      <div class="feature"><strong>新增 Word 题库导入</strong><span>在 App 内选择 .docx 本地解析：按题库标注题型出题，未标注题自由作答；可顺序/随机做全套题，并有独立错题专练。</span></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <span class="eyebrow">APK OR PWA? · 现在有什么区别</span><h2>原生 APK 与原网页版对比</h2>
+    <div class="compare">
+      <div><b>本页的 Android APK（推荐手机使用）</b><p>独立安装包；桌面图标启动；全屏原生外壳，无地址栏；无需联网、无需 GitHub Pages；不申请网络权限；学习记录保存在 App 本地。可通过备份 JSON 迁移记录。</p></div>
+      <div class="old"><b>之前的网页/PWA</b><p>需要 HTTPS 托管；依赖受支持的浏览器与 Service Worker；不同浏览器安装入口不一致；首次需在线加载后缓存离线。两者是独立应用，记录默认不互通。</p></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <span class="eyebrow">CHECKSUM & FAQ · 文件校验与常见问题</span><h2>安装前核对这里</h2>
+    <details open><summary>APK 的 SHA-256 校验值</summary><div class="hash">278554fb8b9e49f7e9a4244a7633f7cbb65e16d98272b5de42752700ff8b4136</div><p>大小：751402 字节（约 0.75 MB）。如果下载中断，请重新下载；不要从陌生第三方渠道安装被改过的安装包。</p></details>
+    <details><summary>更新 App 会丢掉我的做题记录吗？</summary><p>不会自动丢失。以后的新版本使用同一包名和同一发布签名，覆盖安装后本机记录会保留。发布密钥已保存在项目的 signing 文件夹，请妥善备份；丢失密钥后将无法制作可覆盖安装的更新包。</p></details>
+    <details><summary>手机提示“应用未安装”或“解析软件包时出现问题”怎么办？</summary><p>确认 APK 下载完整（核对以上校验值），并且手机系统为 Android 7.0 或更高版本。若曾安装过另一份由不同密钥签名的同名测试包，请先卸载旧测试包再安装本次正式签名版本。</p></details>
+    <details><summary>电脑能安装这个 APK 吗？</summary><p>不能。APK 只用于 Android 手机或平板。电脑继续使用原来的本地版或 GitHub Pages PWA；它们与这个 Android 原生 APK 各自保存本机学习记录，可通过“导出学习记录备份”再“导入备份”迁移。</p></details>
+    <details><summary>它真的不联网也能用吗？</summary><p>是。APK 内置界面、题库数据、图标和全部逻辑，清单中没有 INTERNET 权限；安装和首次启动都不依赖网络。首次从浏览器下载安装包当然需要能访问当前下载地址。</p></details>
+  </section>
+  <div class="footer"><b>植物生理学题库 · Android 原生离线版 v1.1.0</b><br>内容依据 14 份原始课件；课件重点仅据课件线索标注，不代表历年真题预测。学习记录仅存当前设备。</div>
+</div>
+</body>
+</html>
